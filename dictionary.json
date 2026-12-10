@@ -1,0 +1,237 @@
+{
+  "title": "Sosyal Medya Dili Sözlükçesi",
+  "subtitle": "Dijital dünyada kullandığımız kelimeleri birlikte ayıklayalım.",
+  "entries": [
+    {
+      "term": "Like",
+      "type": "Yabancı kelime",
+      "meaning": "Beğeni",
+      "correct": "Beğenmek / beğeni",
+      "example": "Bu gönderiyi beğendim.",
+      "note": "Türkçe karşılığı varken “like atmak” yerine “beğenmek” denebilir."
+    },
+    {
+      "term": "Follow",
+      "type": "Yabancı kelime",
+      "meaning": "Takip etmek",
+      "correct": "Takip etmek",
+      "example": "Yeni hesabı takip ettim.",
+      "note": "“Followlamak” yerine “takip etmek” daha anlaşılırdır."
+    },
+    {
+      "term": "Unfollow",
+      "type": "Yabancı kelime",
+      "meaning": "Takibi bırakmak",
+      "correct": "Takibi bırakmak",
+      "example": "Artık bu hesabı takip etmiyorum.",
+      "note": "Türkçede “takibi bırakmak” ifadesi kullanılabilir."
+    },
+    {
+      "term": "Stalk",
+      "type": "Argo / internet kullanımı",
+      "meaning": "Bir kişinin profilini veya paylaşımlarını gizlice incelemek",
+      "correct": "Profilini incelemek",
+      "example": "Eski paylaşımlarını merak edip profiline baktım.",
+      "note": "Bağlama göre “profilini incelemek” veya “paylaşımlarına göz atmak” denebilir."
+    },
+    {
+      "term": "DM",
+      "type": "Kısaltma",
+      "meaning": "Doğrudan / özel mesaj",
+      "correct": "Özel mesaj",
+      "example": "Sorunu bana özel mesajla iletebilirsin.",
+      "note": "İlk kullanımda “özel mesaj (DM)” biçiminde açıklanabilir."
+    },
+    {
+      "term": "Story",
+      "type": "Yabancı kelime",
+      "meaning": "Hikâye biçimindeki kısa paylaşım",
+      "correct": "Hikâye",
+      "example": "Bugün geziden bir hikâye paylaştım.",
+      "note": "Platform özelliğinden söz ederken “hikâye” kullanılabilir."
+    },
+    {
+      "term": "Repost",
+      "type": "Yabancı kelime",
+      "meaning": "Bir içeriği yeniden paylaşma",
+      "correct": "Yeniden paylaşım",
+      "example": "Duyuruyu kendi hesabımda yeniden paylaştım.",
+      "note": "“Repost etmek” yerine “yeniden paylaşmak” denebilir."
+    },
+    {
+      "term": "Challenge",
+      "type": "Yabancı kelime",
+      "meaning": "Meydan okuma; belirli bir etkinlik veya deneme",
+      "correct": "Meydan okuma",
+      "example": "Okulda kitap okuma meydan okuması başlatıldı.",
+      "note": "Bağlama göre “etkinlik”, “yarışma” veya “meydan okuma” uygun olabilir."
+    },
+    {
+      "term": "Trend",
+      "type": "Yabancı kelime",
+      "meaning": "Eğilim; yaygınlaşan akım",
+      "correct": "Akım / eğilim",
+      "example": "Bu dans akımı kısa sürede yayıldı.",
+      "note": "Sosyal medya bağlamında çoğu zaman “akım” yeterlidir."
+    },
+    {
+      "term": "Viral",
+      "type": "Yabancı kelime",
+      "meaning": "İnternette hızla yayılan içerik",
+      "correct": "Hızla yayılan",
+      "example": "Video internette kısa sürede hızla yayıldı.",
+      "note": "“Viral oldu” yerine “hızla yayıldı” denebilir."
+    },
+    {
+      "term": "Cringe",
+      "type": "Argo / internet kullanımı",
+      "meaning": "Başkasının davranışı nedeniyle utanma veya rahatsızlık hissettiren",
+      "correct": "Utandırıcı / rahatsız edici",
+      "example": "Sahnedeki yapay davranışlar izleyicilere utandırıcı geldi.",
+      "note": "Tek bir karşılık her bağlamda uygun olmayabilir."
+    },
+    {
+      "term": "Random",
+      "type": "Yabancı kelime",
+      "meaning": "Rastgele; beklenmedik",
+      "correct": "Rastgele",
+      "example": "Rastgele bir konu açıp sohbet etmeye başladık.",
+      "note": "“Çok random” yerine “çok beklenmedik” de kullanılabilir."
+    },
+    {
+      "term": "Fake",
+      "type": "Yabancı kelime",
+      "meaning": "Gerçek olmayan; sahte",
+      "correct": "Sahte",
+      "example": "Sahte hesapları bildirdik.",
+      "note": "“Fake hesap” yerine “sahte hesap” kullanılabilir."
+    },
+    {
+      "term": "Spam",
+      "type": "Yabancı kelime",
+      "meaning": "İstenmeyen veya gereksiz ileti",
+      "correct": "İstenmeyen ileti",
+      "example": "Aynı reklam mesajı tekrar tekrar gönderildi.",
+      "note": "Teknik bağlamda “istenmeyen ileti” açıklayıcıdır."
+    },
+    {
+      "term": "Content",
+      "type": "Yabancı kelime",
+      "meaning": "İçerik",
+      "correct": "İçerik",
+      "example": "Öğrenciler bilimle ilgili içerikler hazırladı.",
+      "note": "“Content üretmek” yerine “içerik üretmek” denebilir."
+    },
+    {
+      "term": "Influencer",
+      "type": "Yabancı kelime",
+      "meaning": "Sosyal medyada geniş kitleleri etkileyebilen kişi",
+      "correct": "Sosyal medya etkileyicisi / içerik üreticisi",
+      "example": "İçerik üreticisi, takipçileriyle yeni projesini paylaştı.",
+      "note": "“İçerik üreticisi” ve “sosyal medya etkileyicisi” her zaman tam eş anlamlı değildir."
+    },
+    {
+      "term": "Bio",
+      "type": "Kısaltma",
+      "meaning": "Profildeki kısa tanıtım yazısı",
+      "correct": "Profil açıklaması",
+      "example": "Profil açıklamasına ilgi alanlarını yazdı.",
+      "note": "“Bio” yerine “profil açıklaması” denebilir."
+    },
+    {
+      "term": "Caption",
+      "type": "Yabancı kelime",
+      "meaning": "Fotoğraf veya videonun altındaki açıklama yazısı",
+      "correct": "Açıklama yazısı",
+      "example": "Fotoğrafın altına kısa bir açıklama yazdı.",
+      "note": "“Caption” yerine “açıklama” veya “gönderi açıklaması” kullanılabilir."
+    },
+    {
+      "term": "Edit",
+      "type": "Yabancı kelime",
+      "meaning": "Düzenleme; düzenlemek",
+      "correct": "Düzenleme / düzenlemek",
+      "example": "Videonun renklerini yeniden düzenledim.",
+      "note": "“Edit yapmak” yerine “düzenlemek” denebilir."
+    },
+    {
+      "term": "POV",
+      "type": "Kısaltma",
+      "meaning": "Point of view; bakış açısı",
+      "correct": "Bakış açısı",
+      "example": "Bu sahneye öğrencinin bakış açısından bakalım.",
+      "note": "Kısaltma kullanılacaksa anlamı bilinmelidir."
+    },
+    {
+      "term": "Flex",
+      "type": "Argo / internet kullanımı",
+      "meaning": "Sahip olunan bir şeyi gösteriş amacıyla sergilemek",
+      "correct": "Gösteriş yapmak / hava atmak",
+      "example": "Başarısını başkalarına hava atmak için değil, paylaşmak için anlattı.",
+      "note": "Günlük ve argo bir kullanımdır; resmî dilde uygun değildir."
+    },
+    {
+      "term": "Ghostlamak",
+      "type": "Argo / internet kullanımı",
+      "meaning": "Açıklama yapmadan iletişimi aniden kesmek",
+      "correct": "İletişimi aniden kesmek",
+      "example": "Arkadaşı, mesajlarına yanıt vermeyi bıraktı.",
+      "note": "Argo kullanım yerine davranışı açıkça anlatan ifade seçilebilir."
+    },
+    {
+      "term": "Mood",
+      "type": "Yabancı kelime",
+      "meaning": "Ruh hâli",
+      "correct": "Ruh hâli",
+      "example": "Bugün kendimi neşeli hissediyorum; ruh hâlim çok iyi.",
+      "note": "“Mood” yerine “ruh hâli” kullanılabilir."
+    },
+    {
+      "term": "Vibe",
+      "type": "Yabancı kelime",
+      "meaning": "Bir ortamın veya kişinin verdiği genel his",
+      "correct": "Hava / his / izlenim",
+      "example": "Mekânın sakin bir havası vardı.",
+      "note": "Bağlama göre “hava”, “his” veya “izlenim” seçilebilir."
+    },
+    {
+      "term": "Herkez",
+      "type": "Yazım yanlışı",
+      "meaning": "“Herkes” sözcüğünün yanlış yazımı",
+      "correct": "Herkes",
+      "example": "Herkes toplantıya zamanında geldi.",
+      "note": "Doğru yazım “herkes” şeklindedir."
+    },
+    {
+      "term": "Yalnış",
+      "type": "Yazım yanlışı",
+      "meaning": "“Yanlış” sözcüğünün yanlış yazımı",
+      "correct": "Yanlış",
+      "example": "Yanlış bilgiyi paylaşmadan önce doğrulamalıyız.",
+      "note": "Doğru yazım “yanlış” şeklindedir."
+    },
+    {
+      "term": "Napıyon?",
+      "type": "Özensiz kullanım",
+      "meaning": "“Ne yapıyorsun?” sorusunun konuşma dilindeki kısaltılmış biçimi",
+      "correct": "Ne yapıyorsun?",
+      "example": "Arkadaşıma “Ne yapıyorsun?” diye sordum.",
+      "note": "Samimi konuşmalarda görülse de standart yazı dilinde tam biçim tercih edilir."
+    },
+    {
+      "term": "Abartıyo",
+      "type": "Yazım / söyleyiş kaynaklı kullanım",
+      "meaning": "“Abartıyor” sözcüğünün konuşma diline göre yazılmış biçimi",
+      "correct": "Abartıyor",
+      "example": "Bence olayı biraz abartıyor.",
+      "note": "Standart yazımda “abartıyor” kullanılır."
+    }
+  ],
+  "discussionQuestions": [
+    "Yabancı kelimelerin sosyal medyada yaygınlaşması Türkçeyi nasıl etkiliyor?",
+    "Her yabancı kökenli kelimeyi kullanmak dilimizi yozlaştırır mı?",
+    "Türkçe karşılığı bulunan kelimeleri neden yabancı biçimleriyle kullanıyoruz?",
+    "Sosyal medya platformları Türkçenin gelişimine katkı mı sağlıyor, zarar mı veriyor?",
+    "İnternet dilindeki hangi ifadeler zamanla kalıcı hâle gelebilir?"
+  ]
+}
